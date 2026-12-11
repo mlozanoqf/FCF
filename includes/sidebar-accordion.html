@@ -39,7 +39,7 @@ function initSidebarAccordion() {
 
     var triggerText = document.createElement("span");
     triggerText.className = "menu-text";
-    triggerText.textContent = "Schedule";
+    triggerText.textContent = scheduleLink.textContent.trim();
     sectionTrigger.appendChild(triggerText);
 
     var toggle = document.createElement("a");

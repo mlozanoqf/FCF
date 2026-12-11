@@ -1,6 +1,6 @@
-# Schedule {#sec-schedule}
+# Fall 2026 schedule {#sec-schedule}
 
-{{< meta course.code >}}, {{< meta course.term >}}. Online via Zoom, {{< meta course.meeting-days >}} {{< meta course.meeting-time >}}; Zoom [{{< meta course.zoom >}}]({{< meta course.zoom >}})
+FCF, Fall 2026. Online via Zoom, Tuesday & Friday 10:00 a.m. - 11:30 a.m.; Zoom [https://us02web.zoom.us/j/83198593252](https://us02web.zoom.us/j/83198593252)
 
 **Required materials.** Required readings, essays, videos, and shorts are mandatory course preparation. Each assigned Brigham and Houston chapter is required in full; the session-level section references indicate reading pace rather than exclusions. The assigned sections from Drake and Fabozzi are also required.
 

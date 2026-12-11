@@ -44,6 +44,7 @@ book:
         - course-policies.qmd
         - checklist.qmd
     - schedule.qmd
+    - schedule-spring-2027.qmd
     - part: "References"
       chapters:
         - learning-resources.qmd
